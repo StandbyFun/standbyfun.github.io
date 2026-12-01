@@ -30,19 +30,19 @@
       "items": [
         {
           "label": "全年巡演",
-          "value": "400场"
+          "value": "400+场"
         },
         {
           "label": "合作演员",
-          "value": "xxx位"
+          "value": "100+位"
         },
         {
           "label": "观众人次",
-          "value": "xxxxxxx个"
+          "value": "50w+人次"
         },
         {
           "label": "全网曝光",
-          "value": "xx亿"
+          "value": "超3亿"
         }
       ]
     },
@@ -53,7 +53,8 @@
       "subtitle": "Variety IP",
       "items": [
         {
-          "title": "《喜人奇妙夜》\n全国巡演",
+          "title": "《喜人奇妙夜》\r\n全国巡演",
+          "description": "把Sketch搬进两千座级的大剧场，场场火热。网络综艺变成线下实际票房，从屏幕前笑到剧场里。",
           "image": {
             "src": "content/03_ip/000_喜人奇妙夜/image.jpg",
             "width": 1280,
@@ -61,7 +62,8 @@
           }
         },
         {
-          "title": "《喜剧之王单口季》\n巡回演出",
+          "title": "《喜剧之王单口季》\r\n巡回演出",
+          "description": "S级爆款脱口秀综艺落地全国各地中大剧场，快乐不分线上线下,always standby。",
           "image": {
             "src": "content/03_ip/001_喜剧之王单口季/image.jpg",
             "width": 1280,
@@ -75,36 +77,240 @@
       "type": "scenes",
       "title": "现场照片",
       "subtitle": "On Stage",
+      "rows": [
+        [
+          {
+            "src": "content/04_scenes/row-1/000_现场照片01.jpg",
+            "width": 1280,
+            "height": 853,
+            "alt": "现场照片01"
+          },
+          {
+            "src": "content/04_scenes/row-1/001_现场照片02.jpg",
+            "width": 1280,
+            "height": 853,
+            "alt": "现场照片02"
+          },
+          {
+            "src": "content/04_scenes/row-1/002_现场照片03.jpg",
+            "width": 1280,
+            "height": 853,
+            "alt": "现场照片03"
+          },
+          {
+            "src": "content/04_scenes/row-1/003_现场照片04.jpg",
+            "width": 1280,
+            "height": 853,
+            "alt": "现场照片04"
+          },
+          {
+            "src": "content/04_scenes/row-1/004_现场照片05.jpg",
+            "width": 1280,
+            "height": 853,
+            "alt": "现场照片05"
+          },
+          {
+            "src": "content/04_scenes/row-1/005_现场照片06.jpg",
+            "width": 1280,
+            "height": 853,
+            "alt": "现场照片06"
+          },
+          {
+            "src": "content/04_scenes/row-1/006_现场照片07.jpg",
+            "width": 1280,
+            "height": 853,
+            "alt": "现场照片07"
+          },
+          {
+            "src": "content/04_scenes/row-1/007_现场照片08.jpg",
+            "width": 1280,
+            "height": 853,
+            "alt": "现场照片08"
+          },
+          {
+            "src": "content/04_scenes/row-1/008_现场照片09.jpg",
+            "width": 1280,
+            "height": 853,
+            "alt": "现场照片09"
+          },
+          {
+            "src": "content/04_scenes/row-1/009_现场照片10.jpg",
+            "width": 1280,
+            "height": 853,
+            "alt": "现场照片10"
+          },
+          {
+            "src": "content/04_scenes/row-1/010_现场照片11.jpg",
+            "width": 1280,
+            "height": 853,
+            "alt": "现场照片11"
+          },
+          {
+            "src": "content/04_scenes/row-1/011_现场照片12.jpg",
+            "width": 1280,
+            "height": 853,
+            "alt": "现场照片12"
+          },
+          {
+            "src": "content/04_scenes/row-1/012_现场照片13.jpg",
+            "width": 855,
+            "height": 1280,
+            "alt": "现场照片13"
+          }
+        ],
+        [
+          {
+            "src": "content/04_scenes/row-2/000_现场照片01.jpg",
+            "width": 853,
+            "height": 1280,
+            "alt": "现场照片01"
+          },
+          {
+            "src": "content/04_scenes/row-2/001_现场照片02.jpg",
+            "width": 1280,
+            "height": 853,
+            "alt": "现场照片02"
+          },
+          {
+            "src": "content/04_scenes/row-2/002_现场照片03.jpg",
+            "width": 1280,
+            "height": 853,
+            "alt": "现场照片03"
+          },
+          {
+            "src": "content/04_scenes/row-2/003_现场照片04.jpg",
+            "width": 853,
+            "height": 1280,
+            "alt": "现场照片04"
+          },
+          {
+            "src": "content/04_scenes/row-2/004_现场照片05.jpg",
+            "width": 853,
+            "height": 1280,
+            "alt": "现场照片05"
+          },
+          {
+            "src": "content/04_scenes/row-2/005_现场照片06.png",
+            "width": 1280,
+            "height": 853,
+            "alt": "现场照片06"
+          }
+        ]
+      ],
       "items": [
         {
-          "src": "content/04_scenes/000_喜人奇妙夜深圳站合影.webp",
-          "width": 800,
-          "height": 534,
-          "alt": "喜人奇妙夜深圳站合影"
+          "src": "content/04_scenes/row-1/000_现场照片01.jpg",
+          "width": 1280,
+          "height": 853,
+          "alt": "现场照片01"
         },
         {
-          "src": "content/04_scenes/001_刘旸专场演出.webp",
-          "width": 800,
-          "height": 534,
-          "alt": "刘旸专场演出"
+          "src": "content/04_scenes/row-1/001_现场照片02.jpg",
+          "width": 1280,
+          "height": 853,
+          "alt": "现场照片02"
         },
         {
-          "src": "content/04_scenes/002_剧场座席.webp",
-          "width": 800,
-          "height": 482,
-          "alt": "剧场座席"
+          "src": "content/04_scenes/row-1/002_现场照片03.jpg",
+          "width": 1280,
+          "height": 853,
+          "alt": "现场照片03"
         },
         {
-          "src": "content/04_scenes/003_刘旸教主专场舞台.webp",
-          "width": 304,
-          "height": 202,
-          "alt": "刘旸教主专场舞台"
+          "src": "content/04_scenes/row-1/003_现场照片04.jpg",
+          "width": 1280,
+          "height": 853,
+          "alt": "现场照片04"
         },
         {
-          "src": "content/04_scenes/004_豆豆专场前厅陈列.webp",
-          "width": 800,
-          "height": 534,
-          "alt": "豆豆专场前厅陈列"
+          "src": "content/04_scenes/row-1/004_现场照片05.jpg",
+          "width": 1280,
+          "height": 853,
+          "alt": "现场照片05"
+        },
+        {
+          "src": "content/04_scenes/row-1/005_现场照片06.jpg",
+          "width": 1280,
+          "height": 853,
+          "alt": "现场照片06"
+        },
+        {
+          "src": "content/04_scenes/row-1/006_现场照片07.jpg",
+          "width": 1280,
+          "height": 853,
+          "alt": "现场照片07"
+        },
+        {
+          "src": "content/04_scenes/row-1/007_现场照片08.jpg",
+          "width": 1280,
+          "height": 853,
+          "alt": "现场照片08"
+        },
+        {
+          "src": "content/04_scenes/row-1/008_现场照片09.jpg",
+          "width": 1280,
+          "height": 853,
+          "alt": "现场照片09"
+        },
+        {
+          "src": "content/04_scenes/row-1/009_现场照片10.jpg",
+          "width": 1280,
+          "height": 853,
+          "alt": "现场照片10"
+        },
+        {
+          "src": "content/04_scenes/row-1/010_现场照片11.jpg",
+          "width": 1280,
+          "height": 853,
+          "alt": "现场照片11"
+        },
+        {
+          "src": "content/04_scenes/row-1/011_现场照片12.jpg",
+          "width": 1280,
+          "height": 853,
+          "alt": "现场照片12"
+        },
+        {
+          "src": "content/04_scenes/row-1/012_现场照片13.jpg",
+          "width": 855,
+          "height": 1280,
+          "alt": "现场照片13"
+        },
+        {
+          "src": "content/04_scenes/row-2/000_现场照片01.jpg",
+          "width": 853,
+          "height": 1280,
+          "alt": "现场照片01"
+        },
+        {
+          "src": "content/04_scenes/row-2/001_现场照片02.jpg",
+          "width": 1280,
+          "height": 853,
+          "alt": "现场照片02"
+        },
+        {
+          "src": "content/04_scenes/row-2/002_现场照片03.jpg",
+          "width": 1280,
+          "height": 853,
+          "alt": "现场照片03"
+        },
+        {
+          "src": "content/04_scenes/row-2/003_现场照片04.jpg",
+          "width": 853,
+          "height": 1280,
+          "alt": "现场照片04"
+        },
+        {
+          "src": "content/04_scenes/row-2/004_现场照片05.jpg",
+          "width": 853,
+          "height": 1280,
+          "alt": "现场照片05"
+        },
+        {
+          "src": "content/04_scenes/row-2/005_现场照片06.png",
+          "width": 1280,
+          "height": 853,
+          "alt": "现场照片06"
         }
       ]
     },
@@ -117,7 +323,7 @@
         {
           "artist": "小鹿",
           "title": "我的中女时代",
-          "description": "全球巡演 111 场，覆盖 44 城。",
+          "description": "无论什么时代，都是最好的时代。",
           "poster": {
             "src": "content/05_shows/000_小鹿/poster.webp",
             "width": 555,
@@ -127,6 +333,7 @@
         {
           "artist": "刘旸教主",
           "title": "身心俱疲",
+          "description": "挂专家号，诊断你的身心俱疲。",
           "poster": {
             "src": "content/05_shows/001_刘旸教主/poster.webp",
             "width": 720,
@@ -136,6 +343,7 @@
         {
           "artist": "付航",
           "title": "快乐管理猿",
+          "description": "在荒诞里种出自由。",
           "poster": {
             "src": "content/05_shows/002_付航/poster.webp",
             "width": 720,
@@ -145,6 +353,7 @@
         {
           "artist": "门腔",
           "title": "一门心思",
+          "description": "消除班味，驱散巴气。",
           "poster": {
             "src": "content/05_shows/003_门腔/poster.webp",
             "width": 529,
@@ -154,6 +363,7 @@
         {
           "artist": "门腔",
           "title": "有出息",
+          "description": "场场有出息，一路有惊喜。",
           "poster": {
             "src": "content/05_shows/004_门腔/poster.webp",
             "width": 340,
@@ -163,6 +373,7 @@
         {
           "artist": "王越",
           "title": "短发",
+          "description": "握紧人生的剪刀，把自己修剪成最喜欢的样子。",
           "poster": {
             "src": "content/05_shows/005_王越/poster.webp",
             "width": 720,
@@ -172,6 +383,7 @@
         {
           "artist": "于祥宇",
           "title": "最小单位的于祥宇",
+          "description": "最小单位的于祥宇，带来不止最小单位的快乐。",
           "poster": {
             "src": "content/05_shows/006_于祥宇/poster.webp",
             "width": 720,
@@ -181,6 +393,7 @@
         {
           "artist": "鑫博",
           "title": "发现丑的眼睛2.0",
+          "description": "始于对生活细节的好奇，终于无数双一起「发现」的眼睛。",
           "poster": {
             "src": "content/05_shows/007_鑫博/poster.webp",
             "width": 529,
@@ -190,6 +403,7 @@
         {
           "artist": "豆豆",
           "title": "算你厉害",
+          "description": "厉害的事，算你一个。",
           "poster": {
             "src": "content/05_shows/008_豆豆/poster.webp",
             "width": 720,
@@ -199,6 +413,7 @@
         {
           "artist": "肉食动物",
           "title": "硬币",
+          "description": "把硬币抛向空中的时候，就是实现快乐的时候。",
           "poster": {
             "src": "content/05_shows/009_肉食动物/poster.webp",
             "width": 529,
@@ -208,6 +423,7 @@
         {
           "artist": "航哥",
           "title": "男左女右",
+          "description": "往左往右，我都是我。",
           "poster": {
             "src": "content/05_shows/010_航哥/poster.webp",
             "width": 561,
@@ -225,31 +441,31 @@
         {
           "name": "门腔",
           "role": "脱口秀演员、内容创作者",
-          "focus": "50% 28% 1.1",
+          "focus": "50% 50% 1",
           "photo": {
             "src": "content/06_artists/000_门腔/photo.webp",
-            "width": 800,
-            "height": 1132
+            "width": 960,
+            "height": 1280
           }
         },
         {
           "name": "贤鱼",
           "role": "脱口秀演员、播客策划与主持人",
-          "focus": "72% 26% 1.75",
+          "focus": "50% 50% 1",
           "photo": {
-            "src": "content/06_artists/001_贤鱼/photo.webp",
-            "width": 800,
-            "height": 1201
+            "src": "content/06_artists/001_贤鱼/photo.png",
+            "width": 682,
+            "height": 906
           }
         },
         {
           "name": "多多",
           "role": "脱口秀演员、编剧、播客主播",
-          "focus": "70% 34% 1.9",
+          "focus": "50% 50% 1",
           "photo": {
-            "src": "content/06_artists/002_多多/photo.webp",
-            "width": 800,
-            "height": 1201
+            "src": "content/06_artists/002_多多/photo.png",
+            "width": 721,
+            "height": 952
           }
         }
       ]
@@ -261,33 +477,43 @@
       "subtitle": "Partners",
       "items": [
         {
-          "title": "牛C马O述职"
+          "title": "牛C马O述职",
+          "image": {
+            "src": "content/07_resources/000_牛C马O述职/image.jpg",
+            "width": 1206,
+            "height": 792
+          }
         },
         {
           "title": "大麦",
           "logo": {
-            "src": "content/07_resources/001_大麦/logo.webp",
-            "width": 650,
-            "height": 176
+            "src": "content/07_resources/001_大麦/logo.png",
+            "width": 205,
+            "height": 103
           }
         },
         {
-          "title": "合作剧院"
+          "title": "合作剧院",
+          "image": {
+            "src": "content/07_resources/002_合作剧院/image.webp",
+            "width": 1606,
+            "height": 924
+          }
         },
         {
           "title": "周边",
           "image": {
-            "src": "content/07_resources/003_周边/image.webp",
-            "width": 453,
-            "height": 302
+            "src": "content/07_resources/003_周边/image.png",
+            "width": 960,
+            "height": 1280
           }
         },
         {
           "title": "专场商务",
           "image": {
-            "src": "content/07_resources/004_专场商务/image.webp",
-            "width": 900,
-            "height": 425
+            "src": "content/07_resources/004_专场商务/image.png",
+            "width": 1280,
+            "height": 853
           }
         },
         {
@@ -296,6 +522,14 @@
             "src": "content/07_resources/005_联名合作/image.webp",
             "width": 427,
             "height": 427
+          }
+        },
+        {
+          "title": "学术酒馆",
+          "image": {
+            "src": "content/07_resources/006_学术酒馆/image.jpg",
+            "width": 1280,
+            "height": 837
           }
         }
       ]

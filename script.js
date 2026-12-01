@@ -139,6 +139,7 @@ function renderHero(section, context) {
 
 /* 02 核心数据 */
 function splitFigure(value) {
+  if (!/\d/u.test(value)) return { number: value, unit: "" };
   const match = value.match(/^(.*?\S)\s*([\u3400-\u9fff]+)$/u);
   return match ? { number: match[1], unit: match[2] } : { number: value, unit: "" };
 }
@@ -163,7 +164,7 @@ function renderFigures(section) {
     const value = create("p", "figure-value");
     const { number, unit } = splitFigure(item.value);
     value.style.setProperty("--chars", String(Math.max(3, [...number].length)));
-    value.append(create("span", "figure-number", number));
+    value.append(create("span", /\d/u.test(number) ? "figure-number" : "figure-status", number));
     if (unit) value.append(create("span", "figure-unit", unit));
     figure.append(create("p", "figure-label", item.label), value);
     windowElement.append(figure);
@@ -246,7 +247,10 @@ function renderIp(section) {
     const card = create("figure", "ip-card");
     const visual = create("span", "ip-visual");
     visual.append(createImage(item.image, "", { className: "ip-image" }));
-    card.append(visual, create("figcaption", "ip-caption", item.title));
+    const caption = create("figcaption", "ip-caption");
+    caption.append(create("strong", "ip-caption-title", item.title));
+    if (item.description) caption.append(create("p", "ip-caption-description", item.description));
+    card.append(visual, caption);
     list.append(card);
     cards.push(card);
   });
@@ -335,9 +339,13 @@ function renderIp(section) {
 /* 04 现场照片：两行照片反向滚动，可手动滑动 */
 function renderScenes(section) {
   const element = createSection(section, "scenes");
+  const explicitRows =
+    Array.isArray(section.rows) &&
+    section.rows.length === 2 &&
+    section.rows.every((row) => Array.isArray(row) && row.length > 0);
   const rows = [
-    { items: section.items, speed: 22, className: "marquee-large" },
-    { items: [...section.items].reverse(), speed: -16, className: "marquee-small" },
+    { items: explicitRows ? section.rows[0] : section.items, speed: 22, className: "marquee-large" },
+    { items: explicitRows ? section.rows[1] : [...section.items].reverse(), speed: -16, className: "marquee-small" },
   ];
 
   const marquees = rows.map((row, rowIndex) => {

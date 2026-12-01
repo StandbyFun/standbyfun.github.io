@@ -17,7 +17,7 @@ const schemas = {
     items: { text: { label: true, value: true }, images: {} },
   },
   ip: {
-    items: { text: { title: true }, images: { image: true } },
+    items: { text: { title: true, description: false }, images: { image: true } },
   },
   scenes: {
     gallery: true,
@@ -142,14 +142,14 @@ function sortNumbered(entries, label) {
   return numbered;
 }
 
-async function readGallery(folderPath, label, folderName) {
+async function readGallery(folderPath, label, ...webSegments) {
   const files = (await readdir(folderPath, { withFileTypes: true }))
     .filter((entry) => entry.isFile() && isImage(entry.name))
     .map((entry) => entry.name);
 
   return Promise.all(
     sortNumbered(files, label).map(async (file) => ({
-      ...(await describeImage(folderPath, file.name, label, [folderName])),
+      ...(await describeImage(folderPath, file.name, label, webSegments)),
       alt: file.label.slice(0, -extname(file.label).length),
     })),
   );
@@ -173,7 +173,28 @@ async function readSection(folderName) {
   };
 
   if (schema.gallery) {
-    section.items = await readGallery(folderPath, label, folderName);
+    const directories = (await readdir(folderPath, { withFileTypes: true }))
+      .filter((entry) => entry.isDirectory())
+      .map((entry) => entry.name);
+    const rowNames = ["row-1", "row-2"];
+    const rowCount = rowNames.filter((name) => directories.includes(name)).length;
+
+    if (rowCount) {
+      if (rowCount !== rowNames.length) {
+        throw new Error(`${label} 的分行图库需同时提供 row-1 和 row-2 两个目录。`);
+      }
+      section.rows = await Promise.all(
+        rowNames.map(async (rowName) => {
+          const row = await readGallery(join(folderPath, rowName), `${label}/${rowName}`, folderName, rowName);
+          if (!row.length) throw new Error(`${label}/${rowName} 中至少需要一张图片。`);
+          return row;
+        }),
+      );
+      // 保留扁平列表，兼容使用 items 的内容读取方式；不混入根目录的旧照片。
+      section.items = section.rows.flat();
+    } else {
+      section.items = await readGallery(folderPath, label, folderName);
+    }
   }
 
   if (schema.items) {
