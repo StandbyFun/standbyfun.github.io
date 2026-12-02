@@ -168,7 +168,7 @@ function renderFigures(section) {
     const value = create("p", "figure-value");
     const { prefix, number, unit } = splitFigure(item.value);
     value.style.setProperty("--chars", String(Math.max(3, [...number].length)));
-    if (prefix) value.append(create("span", "figure-status", prefix));
+    if (prefix) value.append(create("span", "figure-prefix", prefix));
     value.append(create("span", /\d/u.test(number) ? "figure-number" : "figure-status", number));
     if (unit) value.append(create("span", "figure-unit", unit));
     figure.append(create("p", "figure-label", item.label), value);

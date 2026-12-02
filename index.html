@@ -10,14 +10,16 @@
     <link rel="preload" href="./fonts/jost-latin-variable.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="./content/index.json?v=20261202-feishu-update" as="fetch" type="application/json" crossorigin />
     <link rel="preload" href="./content/01_hero/background.webp" as="image" type="image/webp" fetchpriority="high" />
-    <link rel="preload" href="./content/01_hero/logo.png" as="image" type="image/png" fetchpriority="high" />
-    <link rel="stylesheet" href="./styles.css?v=20261202-feishu-update" />
-    <script src="./script.js?v=20261202-feishu-update" defer></script>
+    <link rel="preload" href="./content/01_hero/logo.png?v=20261202-logo-fix" as="image" type="image/png" fetchpriority="high" />
+    <link rel="stylesheet" href="./styles.css?v=20261202-logo-footer-fix" />
+    <script src="./script.js?v=20261202-logo-footer-fix" defer></script>
   </head>
   <body>
     <div class="phone">
       <header class="topbar">
-        <a class="topbar-logo" href="#top" aria-label="返回顶部">Stand<i>:</i>by</a>
+        <a class="topbar-logo" href="#top" aria-label="Stand:by 新的派">
+          <img src="./content/01_hero/logo.png?v=20261202-logo-fix" alt="Stand:by 新的派" />
+        </a>
         <button class="topbar-menu" type="button" aria-expanded="false" aria-controls="section-menu">
           <span class="topbar-title" data-current-title>目录</span>
           <span class="topbar-icon" aria-hidden="true"></span>
