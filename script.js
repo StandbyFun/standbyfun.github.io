@@ -140,8 +140,12 @@ function renderHero(section, context) {
 /* 02 核心数据 */
 function splitFigure(value) {
   if (!/\d/u.test(value)) return { number: value, unit: "" };
-  const match = value.match(/^(.*?\S)\s*([\u3400-\u9fff]+)$/u);
-  return match ? { number: match[1], unit: match[2] } : { number: value, unit: "" };
+  const prefix = value.startsWith("超") ? "超" : "";
+  const remainder = prefix ? value.slice(prefix.length) : value;
+  const match = remainder.match(/^(.*?\S)\s*([\u3400-\u9fff]+)$/u);
+  return match
+    ? { prefix, number: match[1], unit: match[2] }
+    : { prefix, number: remainder, unit: "" };
 }
 
 function renderFigures(section) {
@@ -162,8 +166,9 @@ function renderFigures(section) {
   section.items.forEach((item) => {
     const figure = create("div", "figure");
     const value = create("p", "figure-value");
-    const { number, unit } = splitFigure(item.value);
+    const { prefix, number, unit } = splitFigure(item.value);
     value.style.setProperty("--chars", String(Math.max(3, [...number].length)));
+    if (prefix) value.append(create("span", "figure-status", prefix));
     value.append(create("span", /\d/u.test(number) ? "figure-number" : "figure-status", number));
     if (unit) value.append(create("span", "figure-unit", unit));
     figure.append(create("p", "figure-label", item.label), value);

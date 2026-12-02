@@ -7,9 +7,9 @@
       "subtitle": "Never fully ready, always stand:by",
       "cta": "向下浏览",
       "logo": {
-        "src": "content/01_hero/logo.webp",
-        "width": 900,
-        "height": 231
+        "src": "content/01_hero/logo.png",
+        "width": 2508,
+        "height": 510
       },
       "background": {
         "src": "content/01_hero/background.webp",
@@ -38,7 +38,7 @@
         },
         {
           "label": "观众人次",
-          "value": "50w+人次"
+          "value": "50W+人次"
         },
         {
           "label": "全网曝光",
@@ -54,7 +54,7 @@
       "items": [
         {
           "title": "《喜人奇妙夜》\r\n全国巡演",
-          "description": "把Sketch搬进两千座级的大剧场，场场火热。网络综艺变成线下实际票房，从屏幕前笑到剧场里。",
+          "description": "《喜人奇妙夜》2026全国巡演，将新喜剧从线上还原至线下，穿越时空的喜人列车满载观众亲身前往7个不同时空的故事，自上海首演启程，4城30场，超七成观众跨城奔赴——让快乐自剧场发生。",
           "image": {
             "src": "content/03_ip/000_喜人奇妙夜/image.jpg",
             "width": 1280,
@@ -81,236 +81,344 @@
         [
           {
             "src": "content/04_scenes/row-1/000_现场照片01.jpg",
-            "width": 1280,
-            "height": 853,
+            "width": 1600,
+            "height": 1066,
             "alt": "现场照片01"
           },
           {
             "src": "content/04_scenes/row-1/001_现场照片02.jpg",
-            "width": 1280,
-            "height": 853,
+            "width": 1600,
+            "height": 1067,
             "alt": "现场照片02"
           },
           {
             "src": "content/04_scenes/row-1/002_现场照片03.jpg",
-            "width": 1280,
-            "height": 853,
+            "width": 1600,
+            "height": 1067,
             "alt": "现场照片03"
           },
           {
             "src": "content/04_scenes/row-1/003_现场照片04.jpg",
-            "width": 1280,
-            "height": 853,
+            "width": 1600,
+            "height": 1067,
             "alt": "现场照片04"
           },
           {
             "src": "content/04_scenes/row-1/004_现场照片05.jpg",
-            "width": 1280,
-            "height": 853,
+            "width": 1600,
+            "height": 1067,
             "alt": "现场照片05"
           },
           {
             "src": "content/04_scenes/row-1/005_现场照片06.jpg",
-            "width": 1280,
-            "height": 853,
+            "width": 1600,
+            "height": 1067,
             "alt": "现场照片06"
           },
           {
             "src": "content/04_scenes/row-1/006_现场照片07.jpg",
-            "width": 1280,
-            "height": 853,
+            "width": 1600,
+            "height": 1067,
             "alt": "现场照片07"
           },
           {
             "src": "content/04_scenes/row-1/007_现场照片08.jpg",
-            "width": 1280,
-            "height": 853,
+            "width": 1600,
+            "height": 1067,
             "alt": "现场照片08"
           },
           {
             "src": "content/04_scenes/row-1/008_现场照片09.jpg",
-            "width": 1280,
-            "height": 853,
+            "width": 1067,
+            "height": 1600,
             "alt": "现场照片09"
           },
           {
             "src": "content/04_scenes/row-1/009_现场照片10.jpg",
-            "width": 1280,
-            "height": 853,
+            "width": 1600,
+            "height": 1067,
             "alt": "现场照片10"
           },
           {
             "src": "content/04_scenes/row-1/010_现场照片11.jpg",
-            "width": 1280,
-            "height": 853,
+            "width": 1600,
+            "height": 1067,
             "alt": "现场照片11"
           },
           {
             "src": "content/04_scenes/row-1/011_现场照片12.jpg",
-            "width": 1280,
-            "height": 853,
+            "width": 1600,
+            "height": 1067,
             "alt": "现场照片12"
           },
           {
             "src": "content/04_scenes/row-1/012_现场照片13.jpg",
-            "width": 855,
-            "height": 1280,
+            "width": 1600,
+            "height": 1067,
             "alt": "现场照片13"
+          },
+          {
+            "src": "content/04_scenes/row-1/013_现场照片14.jpg",
+            "width": 1600,
+            "height": 1067,
+            "alt": "现场照片14"
+          },
+          {
+            "src": "content/04_scenes/row-1/014_现场照片15.jpg",
+            "width": 1600,
+            "height": 1067,
+            "alt": "现场照片15"
+          },
+          {
+            "src": "content/04_scenes/row-1/015_现场照片16.jpg",
+            "width": 1600,
+            "height": 1067,
+            "alt": "现场照片16"
+          },
+          {
+            "src": "content/04_scenes/row-1/016_现场照片17.jpg",
+            "width": 1600,
+            "height": 1067,
+            "alt": "现场照片17"
+          },
+          {
+            "src": "content/04_scenes/row-1/017_现场照片18.jpg",
+            "width": 1069,
+            "height": 1600,
+            "alt": "现场照片18"
+          },
+          {
+            "src": "content/04_scenes/row-1/018_现场照片19.jpg",
+            "width": 1600,
+            "height": 1067,
+            "alt": "现场照片19"
+          },
+          {
+            "src": "content/04_scenes/row-1/019_现场照片20.jpg",
+            "width": 1600,
+            "height": 1067,
+            "alt": "现场照片20"
           }
         ],
         [
           {
             "src": "content/04_scenes/row-2/000_现场照片01.jpg",
-            "width": 853,
-            "height": 1280,
+            "width": 1067,
+            "height": 1600,
             "alt": "现场照片01"
           },
           {
             "src": "content/04_scenes/row-2/001_现场照片02.jpg",
-            "width": 1280,
-            "height": 853,
+            "width": 1600,
+            "height": 1067,
             "alt": "现场照片02"
           },
           {
             "src": "content/04_scenes/row-2/002_现场照片03.jpg",
-            "width": 1280,
-            "height": 853,
+            "width": 1600,
+            "height": 1067,
             "alt": "现场照片03"
           },
           {
             "src": "content/04_scenes/row-2/003_现场照片04.jpg",
-            "width": 853,
-            "height": 1280,
+            "width": 1600,
+            "height": 1067,
             "alt": "现场照片04"
           },
           {
             "src": "content/04_scenes/row-2/004_现场照片05.jpg",
-            "width": 853,
-            "height": 1280,
+            "width": 1067,
+            "height": 1600,
             "alt": "现场照片05"
           },
           {
-            "src": "content/04_scenes/row-2/005_现场照片06.png",
+            "src": "content/04_scenes/row-2/005_现场照片06.jpg",
             "width": 1280,
             "height": 853,
             "alt": "现场照片06"
+          },
+          {
+            "src": "content/04_scenes/row-2/006_现场照片07.jpg",
+            "width": 1067,
+            "height": 1600,
+            "alt": "现场照片07"
+          },
+          {
+            "src": "content/04_scenes/row-2/007_现场照片08.jpg",
+            "width": 1600,
+            "height": 1067,
+            "alt": "现场照片08"
           }
         ]
       ],
       "items": [
         {
           "src": "content/04_scenes/row-1/000_现场照片01.jpg",
-          "width": 1280,
-          "height": 853,
+          "width": 1600,
+          "height": 1066,
           "alt": "现场照片01"
         },
         {
           "src": "content/04_scenes/row-1/001_现场照片02.jpg",
-          "width": 1280,
-          "height": 853,
+          "width": 1600,
+          "height": 1067,
           "alt": "现场照片02"
         },
         {
           "src": "content/04_scenes/row-1/002_现场照片03.jpg",
-          "width": 1280,
-          "height": 853,
+          "width": 1600,
+          "height": 1067,
           "alt": "现场照片03"
         },
         {
           "src": "content/04_scenes/row-1/003_现场照片04.jpg",
-          "width": 1280,
-          "height": 853,
+          "width": 1600,
+          "height": 1067,
           "alt": "现场照片04"
         },
         {
           "src": "content/04_scenes/row-1/004_现场照片05.jpg",
-          "width": 1280,
-          "height": 853,
+          "width": 1600,
+          "height": 1067,
           "alt": "现场照片05"
         },
         {
           "src": "content/04_scenes/row-1/005_现场照片06.jpg",
-          "width": 1280,
-          "height": 853,
+          "width": 1600,
+          "height": 1067,
           "alt": "现场照片06"
         },
         {
           "src": "content/04_scenes/row-1/006_现场照片07.jpg",
-          "width": 1280,
-          "height": 853,
+          "width": 1600,
+          "height": 1067,
           "alt": "现场照片07"
         },
         {
           "src": "content/04_scenes/row-1/007_现场照片08.jpg",
-          "width": 1280,
-          "height": 853,
+          "width": 1600,
+          "height": 1067,
           "alt": "现场照片08"
         },
         {
           "src": "content/04_scenes/row-1/008_现场照片09.jpg",
-          "width": 1280,
-          "height": 853,
+          "width": 1067,
+          "height": 1600,
           "alt": "现场照片09"
         },
         {
           "src": "content/04_scenes/row-1/009_现场照片10.jpg",
-          "width": 1280,
-          "height": 853,
+          "width": 1600,
+          "height": 1067,
           "alt": "现场照片10"
         },
         {
           "src": "content/04_scenes/row-1/010_现场照片11.jpg",
-          "width": 1280,
-          "height": 853,
+          "width": 1600,
+          "height": 1067,
           "alt": "现场照片11"
         },
         {
           "src": "content/04_scenes/row-1/011_现场照片12.jpg",
-          "width": 1280,
-          "height": 853,
+          "width": 1600,
+          "height": 1067,
           "alt": "现场照片12"
         },
         {
           "src": "content/04_scenes/row-1/012_现场照片13.jpg",
-          "width": 855,
-          "height": 1280,
+          "width": 1600,
+          "height": 1067,
           "alt": "现场照片13"
         },
         {
+          "src": "content/04_scenes/row-1/013_现场照片14.jpg",
+          "width": 1600,
+          "height": 1067,
+          "alt": "现场照片14"
+        },
+        {
+          "src": "content/04_scenes/row-1/014_现场照片15.jpg",
+          "width": 1600,
+          "height": 1067,
+          "alt": "现场照片15"
+        },
+        {
+          "src": "content/04_scenes/row-1/015_现场照片16.jpg",
+          "width": 1600,
+          "height": 1067,
+          "alt": "现场照片16"
+        },
+        {
+          "src": "content/04_scenes/row-1/016_现场照片17.jpg",
+          "width": 1600,
+          "height": 1067,
+          "alt": "现场照片17"
+        },
+        {
+          "src": "content/04_scenes/row-1/017_现场照片18.jpg",
+          "width": 1069,
+          "height": 1600,
+          "alt": "现场照片18"
+        },
+        {
+          "src": "content/04_scenes/row-1/018_现场照片19.jpg",
+          "width": 1600,
+          "height": 1067,
+          "alt": "现场照片19"
+        },
+        {
+          "src": "content/04_scenes/row-1/019_现场照片20.jpg",
+          "width": 1600,
+          "height": 1067,
+          "alt": "现场照片20"
+        },
+        {
           "src": "content/04_scenes/row-2/000_现场照片01.jpg",
-          "width": 853,
-          "height": 1280,
+          "width": 1067,
+          "height": 1600,
           "alt": "现场照片01"
         },
         {
           "src": "content/04_scenes/row-2/001_现场照片02.jpg",
-          "width": 1280,
-          "height": 853,
+          "width": 1600,
+          "height": 1067,
           "alt": "现场照片02"
         },
         {
           "src": "content/04_scenes/row-2/002_现场照片03.jpg",
-          "width": 1280,
-          "height": 853,
+          "width": 1600,
+          "height": 1067,
           "alt": "现场照片03"
         },
         {
           "src": "content/04_scenes/row-2/003_现场照片04.jpg",
-          "width": 853,
-          "height": 1280,
+          "width": 1600,
+          "height": 1067,
           "alt": "现场照片04"
         },
         {
           "src": "content/04_scenes/row-2/004_现场照片05.jpg",
-          "width": 853,
-          "height": 1280,
+          "width": 1067,
+          "height": 1600,
           "alt": "现场照片05"
         },
         {
-          "src": "content/04_scenes/row-2/005_现场照片06.png",
+          "src": "content/04_scenes/row-2/005_现场照片06.jpg",
           "width": 1280,
           "height": 853,
           "alt": "现场照片06"
+        },
+        {
+          "src": "content/04_scenes/row-2/006_现场照片07.jpg",
+          "width": 1067,
+          "height": 1600,
+          "alt": "现场照片07"
+        },
+        {
+          "src": "content/04_scenes/row-2/007_现场照片08.jpg",
+          "width": 1600,
+          "height": 1067,
+          "alt": "现场照片08"
         }
       ]
     },
@@ -333,7 +441,7 @@
         {
           "artist": "刘旸教主",
           "title": "身心俱疲",
-          "description": "挂专家号，诊断你的身心俱疲。",
+          "description": "每一个声音都值得被听见。",
           "poster": {
             "src": "content/05_shows/001_刘旸教主/poster.webp",
             "width": 720,
@@ -343,7 +451,7 @@
         {
           "artist": "付航",
           "title": "快乐管理猿",
-          "description": "在荒诞里种出自由。",
+          "description": "在或许荒诞的世界里，回归自由的快乐。",
           "poster": {
             "src": "content/05_shows/002_付航/poster.webp",
             "width": 720,
@@ -363,7 +471,7 @@
         {
           "artist": "门腔",
           "title": "有出息",
-          "description": "场场有出息，一路有惊喜。",
+          "description": "关于有出息的定义，从来不只有一个。",
           "poster": {
             "src": "content/05_shows/004_门腔/poster.webp",
             "width": 340,
@@ -373,7 +481,7 @@
         {
           "artist": "王越",
           "title": "短发",
-          "description": "握紧人生的剪刀，把自己修剪成最喜欢的样子。",
+          "description": "握住剪刀，修剪出新生的力量。",
           "poster": {
             "src": "content/05_shows/005_王越/poster.webp",
             "width": 720,
@@ -393,7 +501,7 @@
         {
           "artist": "鑫博",
           "title": "发现丑的眼睛2.0",
-          "description": "始于对生活细节的好奇，终于无数双一起「发现」的眼睛。",
+          "description": "始于多看一眼的观察，终于一起「发现」的眼睛。",
           "poster": {
             "src": "content/05_shows/007_鑫博/poster.webp",
             "width": 529,

@@ -1257,7 +1257,7 @@ body:has(.show-dialog[open]) {
 .footer {
   padding: calc(var(--u) * 12) var(--pad) calc(var(--u) * 12 + env(safe-area-inset-bottom));
   display: grid;
-  grid-template-columns: 1fr auto;
+  grid-template-columns: auto 1fr auto;
   align-items: center;
   border-top: 1px solid var(--line);
   color: var(--muted);
@@ -1265,6 +1265,8 @@ body:has(.show-dialog[open]) {
 }
 
 .footer-brand {
+  grid-column: 1;
+  grid-row: 1;
   margin: 0;
   color: var(--ink);
   font-family: var(--latin);
@@ -1282,9 +1284,10 @@ body:has(.show-dialog[open]) {
 }
 
 .footer-contact {
-  grid-column: 1 / -1;
+  grid-column: 2;
+  grid-row: 1;
   justify-self: center;
-  margin: calc(var(--u) * 7) 0 0;
+  margin: 0;
   color: var(--muted);
   font-family: var(--cjk);
   font-size: calc(var(--u) * 3.1);
@@ -1304,6 +1307,8 @@ body:has(.show-dialog[open]) {
 }
 
 .footer-top {
+  grid-column: 3;
+  grid-row: 1;
   display: flex;
   align-items: center;
   gap: 4px;
